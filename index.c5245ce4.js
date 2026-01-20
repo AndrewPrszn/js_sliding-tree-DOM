@@ -1,0 +1,2 @@
+document.addEventListener("DOMContentLoaded",function(){var e=document.getElementById("tree");e&&(e.querySelectorAll("ul").forEach(function(e){return e.style.display="none"}),e.addEventListener("click",function(e){if(e.target&&"SPAN"===e.target.nodeName){var t=e.target.parentElement.querySelector("ul");t&&(t.style.display="none"===getComputedStyle(t).display?"":"none")}}))});
+//# sourceMappingURL=index.c5245ce4.js.map
